@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">长期任务的三条路径</title><desc id="desc">Skill 按需加载知识，Compaction 只摘要已完成旧 turn，Job 让慢命令通过句柄异步查询。</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355070"/></marker><style>.bg{fill:#f7f5ef}.agent{fill:#e4f0f4;stroke:#246b7a;stroke-width:3}.skill{fill:#fff0d8;stroke:#b26b24;stroke-width:2}.compact{fill:#e8f2e9;stroke:#3f7254;stroke-width:2}.job{fill:#eee9f4;stroke:#665487;stroke-width:2}.head{font:700 22px sans-serif;fill:#17313f}.body{font:16px sans-serif;fill:#344a55}.small{font:14px sans-serif;fill:#596b73}.line{stroke:#355070;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:6 5}</style></defs>
+  <rect class="bg" width="1200" height="700"/><text class="head" x="55" y="46">三种压力，三种可查询、可重放的处理方式</text>
+  <rect class="agent" x="455" y="85" width="290" height="105" rx="6"/><text class="head" x="530" y="128">Agent Loop</text><text class="body" x="511" y="163">继续模型/工具循环</text>
+  <rect class="skill" x="55" y="300" width="310" height="180" rx="6"/><text class="head" x="135" y="343">知识压力</text><text class="body" x="103" y="380">Prompt：name + description</text><text class="body" x="116" y="415">load_skill(name)</text><text class="small" x="112" y="449">选中后才读取完整正文</text>
+  <rect class="compact" x="445" y="280" width="310" height="220" rx="6"/><text class="head" x="526" y="323">上下文压力</text><text class="body" x="488" y="360">旧 turn -> summary event</text><text class="body" x="486" y="396">当前 turn 保持原文</text><text class="small" x="485" y="431">原始事件仍留在 JSONL</text><text class="small" x="483" y="461">同一前缀不会重复摘要</text>
+  <rect class="job" x="835" y="300" width="310" height="180" rx="6"/><text class="head" x="915" y="343">时间压力</text><text class="body" x="887" y="380">job_start -> job-N</text><text class="body" x="881" y="415">output / list / stop</text><text class="small" x="886" y="449">Context 关闭时回收进程</text>
+  <path class="line" d="M515 190 C420 240 250 250 215 300"/><path class="line" d="M600 190 V280"/><path class="line" d="M685 190 C785 240 950 250 990 300"/>
+  <path class="line dash" d="M215 480 C280 590 500 570 535 500"/><path class="line dash" d="M990 480 C920 590 710 570 665 500"/>
+  <rect class="agent" x="420" y="575" width="360" height="75" rx="6"/><text class="body" x="493" y="610">Tool Result / Summary Surface</text><text class="small" x="503" y="636">返回下一次模型请求</text>
+  <path class="line" d="M600 500 V575"/>
+</svg>

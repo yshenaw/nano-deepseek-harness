@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-deepseek-harness"
+version = "0.1.0"
+description = "A minimal reproduction of DeepSeek Harness"
+requires-python = ">=3.11"
+dependencies = ["openai>=1.68"]
+
+[project.scripts]
+nano-deepseek-harness = "index:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+py-modules = ["agents", "azure_api", "dynamic", "extensions", "index", "plugins", "runtime"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

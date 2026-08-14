@@ -1,0 +1,13 @@
+[
+  {"id": "agent-loop", "plugin": "agent-loop"},
+  {"id": "coding-tools", "plugin": "tool-coding"},
+  {"id": "permission", "plugin": "policy"},
+  {"id": "console", "plugin": "console"},
+  {"id": "model", "plugin": "model-azure"},
+  {"id": "workspace", "plugin": "workspace-local"},
+  {"id": "shell", "plugin": "shell-local"},
+  {"id": "tools", "plugin": "tools"},
+  {"id": "base-prompt", "plugin": "prompt-file", "config": {"order": 0}},
+  {"id": "prompt", "plugin": "prompt"},
+  {"id": "session", "plugin": "session"}
+]

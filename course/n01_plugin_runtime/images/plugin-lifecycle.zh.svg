@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">插件生命周期与依赖激活</title><desc id="desc">Consumer 先挂载并等待 Service，Provider 出现后激活；关闭时 Consumer 先撤销 effect，Provider 后关闭。</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355070"/></marker><style>.bg{fill:#f7f5ef}.wait{fill:#fff0d8;stroke:#b26b24;stroke-width:2}.active{fill:#e4f0f4;stroke:#246b7a;stroke-width:2}.dispose{fill:#e8f2e9;stroke:#3f7254;stroke-width:2}.head{font:700 23px sans-serif;fill:#17313f}.body{font:16px sans-serif;fill:#344a55}.small{font:14px sans-serif;fill:#596b73}.line{stroke:#355070;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:6 5}</style></defs>
+  <rect class="bg" width="1200" height="620"/><text class="head" x="55" y="48">依赖图决定激活，effect 决定撤销</text>
+  <rect class="wait" x="65" y="105" width="250" height="120" rx="6"/><text class="head" x="111" y="148">Consumer Fiber</text><text class="body" x="112" y="183">PENDING</text><text class="small" x="100" y="207">requires = ("clock",)</text>
+  <rect class="active" x="465" y="105" width="250" height="120" rx="6"/><text class="head" x="518" y="148">Provider Fiber</text><text class="body" x="520" y="183">provide("clock")</text><text class="small" x="531" y="207">Service 进入 Context</text>
+  <rect class="active" x="865" y="105" width="250" height="120" rx="6"/><text class="head" x="911" y="148">Consumer Fiber</text><text class="body" x="932" y="183">ACTIVE</text><text class="small" x="913" y="207">依赖满足后才 apply</text>
+  <path class="line" d="M315 165 H465"/><text class="small" x="340" y="145">稍后挂载 Provider</text><path class="line" d="M715 165 H865"/><text class="small" x="746" y="145">重新检查 PENDING</text>
+  <text class="head" x="55" y="310">关闭方向</text>
+  <rect class="dispose" x="865" y="355" width="250" height="120" rx="6"/><text class="head" x="900" y="398">1. 关闭 Consumer</text><text class="body" x="912" y="433">逆序撤销 Listener</text><text class="small" x="919" y="458">仍可访问 clock</text>
+  <rect class="dispose" x="465" y="355" width="250" height="120" rx="6"/><text class="head" x="501" y="398">2. 关闭 Provider</text><text class="body" x="520" y="433">撤销 clock Service</text><text class="small" x="525" y="458">释放自有资源</text>
+  <rect class="dispose" x="65" y="355" width="250" height="120" rx="6"/><text class="head" x="107" y="398">Context 已清空</text><text class="body" x="128" y="433">Fibers DISPOSED</text>
+  <path class="line" d="M865 415 H715"/><path class="line" d="M465 415 H315"/>
+  <path class="line dash" d="M990 225 V355"/><text class="small" x="1002" y="296">依赖者先关闭</text>
+  <text class="small" x="55" y="560">同一个所有权规则也适用于 Service、Event Listener、Prompt section、Tool 和动态 Package。</text>
+</svg>
