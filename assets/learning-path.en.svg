@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">Nano DeepSeek Harness six-lesson learning path</title>
+  <desc id="desc">The first three lessons form the complete 1000-line core. The next three add long-running work, multiple agents, and dynamic runtime extension.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315b72"/></marker>
+    <style>.bg{fill:#f7f5ef}.core{fill:#e4f0f4;stroke:#246b7a;stroke-width:2}.ext{fill:#e8f2e9;stroke:#3f7254;stroke-width:2}.head{font:700 22px sans-serif;fill:#17313f}.body{font:16px sans-serif;fill:#344a55}.small{font:14px sans-serif;fill:#536a72}.line{stroke:#315b72;stroke-width:2.2;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect class="bg" width="1200" height="460"/>
+  <text class="head" x="55" y="48">Six lessons, from a composable kernel to controlled runtime extension</text>
+  <text class="small" x="55" y="76">Lessons 1-3: complete core (≤1000 lines)　　Lessons 4-6: optional extensions (≤2000 lines total)</text>
+  <rect class="core" x="45" y="130" width="165" height="145" rx="6"/><text class="head" x="91" y="171">n01</text><text class="body" x="72" y="207">Plugin Kernel</text><text class="small" x="65" y="239">Context · Fiber</text>
+  <rect class="core" x="235" y="130" width="165" height="145" rx="6"/><text class="head" x="281" y="171">n02</text><text class="body" x="267" y="207">Agent Spine</text><text class="small" x="249" y="239">Model · Tools · Loop</text>
+  <rect class="core" x="425" y="130" width="165" height="145" rx="6"/><text class="head" x="471" y="171">n03</text><text class="body" x="445" y="207">Replayable Input</text><text class="small" x="454" y="239">Prompt · JSONL</text>
+  <rect class="ext" x="650" y="130" width="165" height="145" rx="6"/><text class="head" x="696" y="171">n04</text><text class="body" x="674" y="207">Long-Running</text><text class="small" x="660" y="239">Skill · Compact · Job</text>
+  <rect class="ext" x="840" y="130" width="165" height="145" rx="6"/><text class="head" x="886" y="171">n05</text><text class="body" x="862" y="207">Many Worlds</text><text class="small" x="858" y="239">Scope · Subagent</text>
+  <rect class="ext" x="1030" y="130" width="125" height="145" rx="6"/><text class="head" x="1067" y="171">n06</text><text class="body" x="1040" y="207">Runtime Ext.</text><text class="small" x="1038" y="239">Version · Rollback</text>
+  <path class="line" d="M210 202 H235"/><path class="line" d="M400 202 H425"/><path class="line" d="M590 202 H650"/><path class="line" d="M815 202 H840"/><path class="line" d="M1005 202 H1030"/>
+  <path d="M45 330 H590" stroke="#246b7a" stroke-width="4"/><text class="body" x="145" y="370">One runnable, composable, replayable agent</text>
+  <path d="M650 330 H1155" stroke="#3f7254" stroke-width="4"/><text class="body" x="720" y="370">Grow one plugin model without enlarging the kernel</text>
+</svg>

@@ -2,6 +2,8 @@
 
 [English](README.md) | [中文](README-zh.md)
 
+![Nano DeepSeek Harness：从 0 到 0.1](Nano_DeepSeek_Harness.jpg)
+
 ## 主体性来自模型，Harness 提供行动环境
 
 一个 Agent 产品可以拆成两个部分：
@@ -152,8 +154,8 @@ dynamic.py          动态 Package 生命周期
 index.py            Profile 组合与 CLI
 profile.json        1000 行核心组合
 profile-*.json      渐进扩展组合
-course/             六课中文课程
-assets/             课程总览图
+course/             六课中英文课程
+assets/             中英文课程总览图
 skills/             示例 Skill
 tests/              本地测试与真实 Azure E2E
 ```

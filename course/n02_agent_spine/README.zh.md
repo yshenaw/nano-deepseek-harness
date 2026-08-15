@@ -1,5 +1,7 @@
 # n02：Loop 也是插件 -- 组装最小可用 Agent
 
+[English](README.md) | [中文](README.zh.md)
+
 [课程首页](../../README-zh.md) · [n01](../n01_plugin_runtime/README.zh.md) ← n02 → [n03](../n03_replayable_core/README.zh.md)
 
 > **“模型是 Provider，Loop 是 Consumer；两者都不是内核。”**

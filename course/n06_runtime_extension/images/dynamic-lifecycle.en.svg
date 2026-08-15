@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Dynamic package define, run, stop, and rollback</title><desc id="desc">The model inspects the runtime and appends an immutable definition. Explicit Run creates a fiber. Stop removes resources but retains definitions. Failed upgrade restores the old version.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355070"/></marker><style>.bg{fill:#f7f5ef}.inspect{fill:#e4f0f4;stroke:#246b7a;stroke-width:2}.define{fill:#fff0d8;stroke:#b26b24;stroke-width:2}.run{fill:#e8f2e9;stroke:#3f7254;stroke-width:3}.stop{fill:#f4e7e5;stroke:#995148;stroke-width:2}.version{fill:#fff;stroke:#80776c;stroke-width:1.5}.head{font:700 22px sans-serif;fill:#17313f}.body{font:16px sans-serif;fill:#344a55}.small{font:14px sans-serif;fill:#596b73}.line{stroke:#355070;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.fail{stroke:#995148;stroke-dasharray:7 5}</style></defs>
+  <rect class="bg" width="1200" height="720"/><text class="head" x="55" y="46">Define is not run, stop is not delete, rollback is not rewrite</text>
+  <rect class="inspect" x="55" y="105" width="220" height="115" rx="6"/><text class="head" x="112" y="146">Inspect</text><text class="body" x="90" y="180">Services · Tools</text><text class="small" x="93" y="204">Fibers · Packages</text>
+  <rect class="define" x="360" y="85" width="250" height="155" rx="6"/><text class="head" x="431" y="126">Define</text><text class="body" x="401" y="160">AST + compile</text><text class="body" x="399" y="190">append immutable Version</text><text class="small" x="418" y="218">do not execute source</text>
+  <rect class="run" x="700" y="95" width="230" height="135" rx="6"/><text class="head" x="771" y="138">Run</text><text class="body" x="752" y="174">mount ordinary Fiber</text><text class="small" x="746" y="202">tool / listener becomes live</text>
+  <rect class="stop" x="1010" y="105" width="150" height="115" rx="6"/><text class="head" x="1053" y="146">Stop</text><text class="body" x="1032" y="180">dispose effects</text><text class="small" x="1024" y="204">definition remains</text>
+  <path class="line" d="M275 162 H360"/><path class="line" d="M610 162 H700"/><path class="line" d="M930 162 H1010"/>
+  <text class="head" x="55" y="335">Immutable version axis</text>
+  <rect class="version" x="120" y="385" width="190" height="85" rx="5"/><text class="body" x="178" y="420">demo@1</text><text class="small" x="161" y="448">digest: a1...</text>
+  <rect class="version" x="405" y="385" width="190" height="85" rx="5"/><text class="body" x="463" y="420">demo@2</text><text class="small" x="446" y="448">digest: b2...</text>
+  <rect class="version" x="690" y="385" width="190" height="85" rx="5"/><text class="body" x="748" y="420">demo@3</text><text class="small" x="731" y="448">digest: c3...</text>
+  <path class="line" d="M310 427 H405"/><text class="small" x="330" y="407">append</text><path class="line" d="M595 427 H690"/><text class="small" x="615" y="407">append</text>
+  <rect class="run" x="405" y="545" width="190" height="85" rx="5"/><text class="body" x="443" y="580">running = 2</text><text class="small" x="454" y="608">active Fiber</text><path class="line" d="M500 470 V545"/>
+  <path class="line" d="M690 585 H595"/><text class="small" x="614" y="566">rollback</text><path class="line fail" d="M785 470 C790 540 680 600 595 600"/><text class="small" x="714" y="532">failed upgrade: restore old</text>
+  <path class="line" d="M500 630 C500 670 980 660 1080 220"/><text class="small" x="700" y="674">stop: Fiber leaves; Versions remain</text>
+  <text class="small" x="55" y="690">All source executes in the current Python process. Validation is not a sandbox, and extension is not model evolution.</text>
+</svg>

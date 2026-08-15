@@ -1,5 +1,7 @@
 # n03：凡模型可见，皆可重建 -- 完成 1000 行核心
 
+[English](README.md) | [中文](README.zh.md)
+
 [课程首页](../../README-zh.md) · [n02](../n02_agent_spine/README.zh.md) ← n03 → [n04](../n04_long_running/README.zh.md)
 
 > **“不要把 messages 当作事实；它只是事件流的一种投影。”**

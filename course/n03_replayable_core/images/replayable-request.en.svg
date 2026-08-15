@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">From request recording to JSONL cold recovery</title><desc id="desc">Prompt and tools assemble into a request header before the model call. Every fact enters JSONL and restart projects the same messages again.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355070"/></marker><style>.bg{fill:#f7f5ef}.stage{fill:#e4f0f4;stroke:#246b7a;stroke-width:2}.event{fill:#fff;stroke:#80776c;stroke-width:2}.guard{fill:#f4e7e5;stroke:#995148;stroke-width:2}.store{fill:#e8f2e9;stroke:#3f7254;stroke-width:3}.head{font:700 22px sans-serif;fill:#17313f}.body{font:16px sans-serif;fill:#344a55}.small{font:14px sans-serif;fill:#596b73}.line{stroke:#355070;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:6 5}</style></defs>
+  <rect class="bg" width="1200" height="720"/><text class="head" x="55" y="46">Every model-visible input first becomes a persistent fact</text>
+  <rect class="stage" x="50" y="100" width="220" height="115" rx="6"/><text class="head" x="85" y="140">Assemble Request</text><text class="body" x="84" y="176">prompt contributions</text><text class="small" x="95" y="201">exact tool schemas</text>
+  <rect class="event" x="350" y="100" width="220" height="115" rx="6"/><text class="head" x="382" y="140">request/header</text><text class="body" x="391" y="176">append before send</text><text class="small" x="390" y="201">provider · model · system</text>
+  <rect class="stage" x="650" y="100" width="220" height="115" rx="6"/><text class="head" x="710" y="140">Model</text><text class="body" x="690" y="176">assistant/message</text><text class="small" x="696" y="201">text or tool call</text>
+  <rect class="guard" x="950" y="100" width="200" height="115" rx="6"/><text class="head" x="995" y="140">Guard</text><text class="body" x="974" y="176">allowed / denied</text><text class="small" x="987" y="201">decision is an event</text>
+  <path class="line" d="M270 157 H350"/><path class="line" d="M570 157 H650"/><path class="line" d="M870 157 H950"/>
+  <rect class="event" x="870" y="315" width="280" height="120" rx="6"/><text class="head" x="937" y="357">tool/result</text><text class="body" x="922" y="392">content · is_error</text><text class="small" x="923" y="417">correlated call_id</text>
+  <rect class="store" x="365" y="300" width="330" height="150" rx="6"/><text class="head" x="472" y="344">JSONL</text><text class="body" x="421" y="382">seq · time · type · data</text><text class="small" x="422" y="412">append-only source of truth</text>
+  <path class="line" d="M1050 215 V315"/><path class="line dash" d="M460 215 V300"/><path class="line dash" d="M760 215 C740 260 660 285 635 300"/><path class="line dash" d="M870 375 H695"/>
+  <text class="head" x="55" y="540">Process restart</text>
+  <rect class="stage" x="260" y="505" width="250" height="120" rx="6"/><text class="head" x="302" y="547">Session(path)</text><text class="body" x="297" y="582">validate contiguous seq</text><text class="small" x="294" y="607">load persistent events</text>
+  <rect class="stage" x="690" y="505" width="250" height="120" rx="6"/><text class="head" x="733" y="547">messages()</text><text class="body" x="727" y="582">project model input</text><text class="small" x="718" y="607">live == cold restored</text>
+  <path class="line" d="M365 450 C355 480 350 490 350 505"/><path class="line" d="M510 565 H690"/>
+  <text class="small" x="55" y="680">A projection may be deleted and rebuilt; the event stream does not depend on hidden memory state.</text>
+</svg>

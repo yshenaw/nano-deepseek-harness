@@ -1,5 +1,7 @@
 # n06：扩展运行时，而不是模型 -- 动态 Package 生命周期
 
+[English](README.md) | [中文](README.zh.md)
+
 [课程首页](../../README-zh.md) · [n05](../n05_multi_agent/README.zh.md) ← n06
 
 > **“模型可以编写进程内插件，但这不是训练、进化或安全沙箱。”**

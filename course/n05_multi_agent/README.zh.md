@@ -1,5 +1,7 @@
 # n05：同一进程，不同世界 -- Scoped Context 与 Subagent
 
+[English](README.md) | [中文](README.zh.md)
+
 [课程首页](../../README-zh.md) · [n04](../n04_long_running/README.zh.md) ← n05 → [n06](../n06_runtime_extension/README.zh.md)
 
 > **“Subagent 是一种 Capability，不是主 Loop 中的特殊递归分支。”**

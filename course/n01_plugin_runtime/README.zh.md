@@ -1,5 +1,7 @@
 # n01：一切皆插件 -- 构建最小组合运行时
 
+[English](README.md) | [中文](README.zh.md)
+
 [课程首页](../../README-zh.md) · n01 → [n02](../n02_agent_spine/README.zh.md)
 
 > **“Loop 不是内核，组合协议才是。”**

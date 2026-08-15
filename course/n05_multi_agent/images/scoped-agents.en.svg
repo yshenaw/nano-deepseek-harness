@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Scoped agents and ordinary-tool delegation</title><desc id="desc">The parent context provides shared model, workspace, and shell services. Researcher and Worker child contexts own separate prompts, tools, sessions, and loops. The parent calls delegate as a normal tool.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355070"/></marker><style>.bg{fill:#f7f5ef}.parent{fill:#e4f0f4;stroke:#246b7a;stroke-width:3}.childA{fill:#fff0d8;stroke:#b26b24;stroke-width:2}.childB{fill:#e8f2e9;stroke:#3f7254;stroke-width:2}.local{fill:#fff;stroke:#80776c;stroke-width:1.5}.head{font:700 22px sans-serif;fill:#17313f}.body{font:16px sans-serif;fill:#344a55}.small{font:14px sans-serif;fill:#596b73}.line{stroke:#355070;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.inherit{stroke-dasharray:7 5}</style></defs>
+  <rect class="bg" width="1200" height="700"/><text class="head" x="55" y="46">Share providers, not agent worlds</text>
+  <rect class="parent" x="170" y="85" width="860" height="175" rx="8"/><text class="head" x="485" y="125">Parent Context</text>
+  <rect class="local" x="225" y="155" width="180" height="70" rx="4"/><text class="body" x="274" y="187">Model</text><text class="small" x="253" y="211">shared provider</text>
+  <rect class="local" x="510" y="155" width="180" height="70" rx="4"/><text class="body" x="549" y="187">Workspace</text><text class="small" x="542" y="211">shared file boundary</text>
+  <rect class="local" x="795" y="155" width="180" height="70" rx="4"/><text class="body" x="859" y="187">Shell</text><text class="small" x="832" y="211">shared execution provider</text>
+  <rect class="childA" x="95" y="385" width="430" height="235" rx="8"/><text class="head" x="205" y="428">Researcher Child</text>
+  <rect class="local" x="135" y="465" width="150" height="65" rx="4"/><text class="body" x="177" y="494">Prompt</text><text class="small" x="159" y="517">investigate; do not edit</text>
+  <rect class="local" x="315" y="465" width="170" height="65" rx="4"/><text class="body" x="358" y="494">Tools</text><text class="small" x="344" y="517">read_file</text>
+  <text class="small" x="180" y="575">separate Session · separate Loop</text>
+  <rect class="childB" x="675" y="385" width="430" height="235" rx="8"/><text class="head" x="805" y="428">Worker Child</text>
+  <rect class="local" x="715" y="465" width="150" height="65" rx="4"/><text class="body" x="757" y="494">Prompt</text><text class="small" x="739" y="517">complete and verify</text>
+  <rect class="local" x="895" y="465" width="170" height="65" rx="4"/><text class="body" x="938" y="494">Tools</text><text class="small" x="916" y="517">read · write · bash</text>
+  <text class="small" x="765" y="575">separate Session · separate Loop</text>
+  <path class="line inherit" d="M315 225 C280 300 250 330 250 385"/><path class="line inherit" d="M600 225 C500 300 420 330 400 385"/><path class="line inherit" d="M885 225 C1000 300 1010 330 990 385"/><path class="line inherit" d="M600 225 C700 300 780 330 800 385"/>
+  <rect class="parent" x="475" y="300" width="250" height="60" rx="6"/><text class="body" x="530" y="337">delegate(preset, task)</text><path class="line" d="M530 360 L445 385"/><path class="line" d="M670 360 L755 385"/>
+  <text class="small" x="55" y="670">The parent loop sees one ordinary tool call. The provider owns child composition, history, and tool boundaries.</text>
+</svg>

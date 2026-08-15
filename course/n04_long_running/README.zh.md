@@ -1,5 +1,7 @@
 # n04：Agent 必须能长期工作 -- Skill、压缩与后台 Job
 
+[English](README.md) | [中文](README.zh.md)
+
 [课程首页](../../README-zh.md) · [n03](../n03_replayable_core/README.zh.md) ← n04 → [n05](../n05_multi_agent/README.zh.md)
 
 > **“慢工作获得句柄，旧历史获得摘要，知识只在需要时加载。”**
